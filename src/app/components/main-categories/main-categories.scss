@@ -1,0 +1,31 @@
+.main-categories {
+  padding-top: 50px;
+  padding-bottom: 50px;
+
+  .categories-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 50px;
+
+    .categories-item {
+      background: #ffffff;
+      box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+      width: 130px;
+      height: 130px;
+      border-radius: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      text-align: center;
+
+      &-image {
+      }
+
+      &-name {
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+.footer {
+  width: 100%;
+  min-height: 55px;
+  background: #232343;
+  color: #fff;
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+  }
+}

@@ -1,0 +1,17 @@
+<div class="main-categories">
+  <div class="container">
+    <h2>
+      Główne kategorie
+    </h2>
+    <div class="categories-list">
+      @for (category of categories; track category.id) {
+        <div class="categories-item" (click)="onCategory(category.param)">
+          <div class="categories-item-image">
+            <img [ngSrc]="category.imageUrl" alt="category name" width="50" height="50" />
+          </div>
+          <div class="categories-item-name">{{ category.name }}</div>
+        </div>
+      }
+    </div>
+  </div>
+</div>

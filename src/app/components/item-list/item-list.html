@@ -1,0 +1,18 @@
+<div class="items-list">
+  @if (items().length) {
+    @for (item of items(); track item.id) {
+      <div class="items-list-item" (click)="onItem(item.url)">
+        <div class="items-list-item-image">
+          <img [ngSrc]="item.imageUrl" width="280" height="220" alt="item image" />
+        </div>
+        <div class="items-list-item-name">{{ item.name }}</div>
+        <div class="items-list-item-condition">{{ item.condition }}</div>
+        <div class="items-list-item-town">{{ item.town }}</div>
+        <div class="items-list-item-created">{{ item.created }}</div>
+        <div class="items-list-item-price">{{ item.price }}</div>
+      </div>
+    }
+  } @else {
+    <div class="info">Brak danych.</div>
+  }
+</div>
